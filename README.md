@@ -3,7 +3,6 @@
 **Project:** Community Health-Centre Appointment and Queue Management System  
 **Student name:** D.Ssarvesh  
 **Register number:** 1921260284  
-**GitHub repository:** `CSA09-<RegisterNumber>-Assignment1`  
 **Java version:** Java 17 or later  
 **Build:** Plain `javac` (no external libraries)
 
