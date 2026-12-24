@@ -1,0 +1,17 @@
+package model;
+
+public class EmergencyPatient extends Patient {
+    public EmergencyPatient(String id, String name, int age) {
+        super(id, name, age);
+    }
+
+    @Override
+    public String getCategory() {
+        return "Emergency";
+    }
+
+    @Override
+    public int calculatePriority() {
+        return 3;
+    }
+}

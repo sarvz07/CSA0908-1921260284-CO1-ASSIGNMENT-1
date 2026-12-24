@@ -1,0 +1,12 @@
+REGISTERED PATIENTS
+P101 - Arun (Walk-in), token 1
+P102 - Meena (Appointment), token 2
+P103 - Ravi (Emergency), token 3
+
+NEXT PATIENT IN QUEUE
+Ravi - Emergency
+
+Standard bill: Rs. 500.00
+Eligible senior bill: Rs. 400.00
+Appointments allocated: 2
+Patients remaining in queue: 2
